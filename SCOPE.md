@@ -1,0 +1,6 @@
+# SpendLog v1.0 scope
+Instructor brief: individual/pair, three weeks, deadline December 4, 2026. Build and deploy single-page full-stack tracker; live demo using real expenses. Required expense fields and only four expense table columns: Date, Description, Category, Amount. Exactly three reports, one row per category, calendar date, calendar month respectively. Inclusive shared start/end filter affects all three reports. One currency. No login/accounts/passwords.
+
+Approved decisions: edit modal, confirmed deletion, predefined categories with Other, reports-only filter, default all expenses, block future expense dates, horizontal dashboard. PHP currency, Philippine calendar date, integer centavos internally. Categories: Food & Drinks, Transportation, Education, Shopping, Bills & Utilities, Health, Entertainment, Other. Validate positive amounts with at most two decimals. No additional reports. No authentication; public deployment is shared, use non-sensitive data only.
+
+Phase 1: configuration, database connection, Express foundation, health route, design tokens, startup page, tests. Phase 2: model, CRUD and reports. Phase 3: UI; Phase 4: integration; Phase 5: testing; Phase 6: deployment; Phase 7: demo. Do not proceed past Phase 1 until local verification passes.

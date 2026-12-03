@@ -1,0 +1,4 @@
+# SpendLog design — adapted from WattVision
+Technical, compact dashboard; no sidebar, hero, decorative gradients, glass effects or extra KPI cards. Use one page, responsive 12-column grid, horizontal entry form, full-width four-column expense table and three report panels below a shared date filter. Stack sections on mobile. Reports require grouped rows; charts only supplement them.
+
+Tokens: background #121212, surface #1E1E1E, cyan #00E5FF, border #2C2C2E, text #FFFFFF, muted #98989D, success #32D74B, error #FF453A. Cards 16px radius, 20px padding; 8px spacing scale. Inter 14px body, 24px semibold heading; JetBrains Mono for money. Functional Lucide icons only. Phase 1 uses system font fallback; actual font and icon assets to be integrated in Phase 3. See DESIGN.reference.md for unchanged original.
